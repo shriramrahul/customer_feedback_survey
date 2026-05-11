@@ -1,0 +1,216 @@
+curl 'https://cf.sbmurban.org/register' \
+  -H 'accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'cache-control: max-age=0' \
+  -H 'if-modified-since: Sun, 26 Apr 2026 07:36:06 GMT' \
+  -H 'if-none-match: W/"69edc066-2f5"' \
+  -H 'priority: u=0, i' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: document' \
+  -H 'sec-fetch-mode: navigate' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'sec-fetch-user: ?1' \
+  -H 'upgrade-insecure-requests: 1' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://cf.sbmurban.org/static/js/main.f0aaf254.js' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'if-modified-since: Sun, 26 Apr 2026 07:36:06 GMT' \
+  -H 'if-none-match: "69edc066-b6eb9"' \
+  -H 'referer: https://cf.sbmurban.org/register' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: script' \
+  -H 'sec-fetch-mode: no-cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://cf.sbmurban.org/static/css/main.c3b61191.css' \
+  -H 'accept: text/css,*/*;q=0.1' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'if-modified-since: Sun, 26 Apr 2026 07:36:06 GMT' \
+  -H 'if-none-match: "69edc066-37d68"' \
+  -H 'priority: u=0' \
+  -H 'referer: https://cf.sbmurban.org/register' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: style' \
+  -H 'sec-fetch-mode: no-cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://cf.sbmurban.org/static/media/LogoMohua.d156775bc0ab681749e7007e313d53d1.svg' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'Referer: https://cf.sbmurban.org/register' \
+  -H 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' ;
+curl 'https://cf.sbmurban.org/static/media/LogoSBM-White.889ed0102b66d3003907dea6f4a7adea.svg' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'Referer: https://cf.sbmurban.org/register' \
+  -H 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' ;
+curl 'https://cf.sbmurban.org/static/media/SBM-CITIZEN-FEEDBACKLeaf-BG.061553405912c35269fe.svg' \
+  -H 'accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'if-modified-since: Sun, 26 Apr 2026 07:35:36 GMT' \
+  -H 'if-none-match: "69edc048-10102c"' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/static/css/main.c3b61191.css' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: image' \
+  -H 'sec-fetch-mode: no-cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://play-lh.googleusercontent.com/rjT-nHgcDFqR6zo0wGrkMWz1GCeFyexmPiuRGS3KnzULPYBqbH2kt9B37etsGvJ8w7NTAjnIavUKRXDBlXY7-9g=w480-h960-rw' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'Referer: https://cf.sbmurban.org/' \
+  -H 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/phoneNumberExists/9205230727' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'authorization: xexQhmvyyIeF4xtOg6JprpBm7nWOGtGGwMhLCpYunb/T1HQfVOs7yjxLyNIEJRluljdAJQHZxmZMCkY1aaAwNHUS5UeBvSddd786z8UUmTUshB91mL7y1heNSSSyGyzfL9W+8ukOh7O/Fqu16nNmD1cbPVF3NWANdKLUoQoO1TlTRP3Q9QswSQ/9Otp6c6nb0O9p9Nh7k7aMemqOfEJBC6XzKVLQF3GbCrLPM0keFbUrczN3ldpybAxVswMcQRTHE0FexobHolTfTw==' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/phoneNumberExists/9205230727' \
+  -X 'OPTIONS' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'access-control-request-headers: authorization' \
+  -H 'access-control-request-method: GET' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/generate-otp/9205230727' \
+  -X 'OPTIONS' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'access-control-request-headers: authorization,content-type' \
+  -H 'access-control-request-method: POST' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/generate-otp/9205230727' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'authorization: ZCQOeur/iscOrTID+6p2EBaUn3Wk6Kz3JE7jMjXEl6IR0+FbjcX8ieaNkutJT9d9EEmZvvmLO5Quov7Q+RSWR+gy1801ZYfjJhiLUR9DFVByxbtiUq6sfKX8DwrUtE1KW/IOOCMS3b5G3xXp5Idho18eWX1lGSy+fkubfxeLwDLZNJWrbwU6t3HET/e8JvZPJbHAMe5XwYw1l1MpGMqK6bDDulUCRibeORBv0V5x2yJFwMvAlL5cESmjO/EPdjvh/vln0bDmxWYqzw==' \
+  -H 'content-type: application/json' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' \
+  --data-raw '{}' ;
+curl 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAACh0lEQVR4nO3aSW4TQRTG8TYGse/iCJwIyRIneDtOUCUlzGMgzPMMIZgENuy5AK8OwFEQUqN25GBDiNylnqrr/5N6EcmSq77vdaXVcpYBAAAAAAAAAAAAAAAAwILc6anc6peTZ34cTy4Y+X7MOJ2ecHq6s/CN8z+N80Xu9GtSJUgZvv9c7t04/6v1EhbDn1/JlCBL4Retl3BQ+MmUIAeG314Jh4U/+BLk0PCbL2GV8AdbgqwUfrMlGOe3V1zA3mX9brnwbAjhW79bae/Ob9e/kMl0nDvdqrKQ6O8EqTT582unucErS7D6PokSJCB8q5+av+v37oR3gy5B+hp+CiVIYPhr3462u9DZceTfDqoECTnzddp++EMsQUIm33/sLvyl48i/iboEiTX8ucl0bKy+jrIECXrU3O5P+DGXIEMJf7EEp6+iKEGqh59b/6G/4c+tFUd6X4IEhj+ZjrMolCVYfdnLEiQgfKdb8YS/rxjl1j/sVQkSdOa/KAcqi1Mxyp0+6EUJEvSo+Tzi8HtUgiQb/uJxpPc7KUGCXi88G1D4HZYghP9vCc7fa6UECXqr+XSAk/+3YmSsv9toCRL0qPkkgfBbKEEIf/USnL9Tawmh4WfFKEtTMTJOb9dSQtjrhccJhz9XQwlBk+8fEf7S/wTdDCqB8LsrwZQ/mKr6oymrm0z+IXKnlysFWu26Vdu8DJmxeqn28K2/2fW+omKcXqyxgI2u95NyCRtd7yNqxvoLoeHnVm90vf5BMM6frxy+0+tdrzvZEnLCb6gEq+dWOHauNfT1KBmnZ/8/+f7q7ENov4Sc8NtlrK7/OXb8lZa/HvslWF2f/QEAAAAAAAAAAAAAAAAAAABk3foNELzCEXLS4j8AAAAASUVORK5CYII=' \
+  -H 'User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' \
+  -H 'Referer;' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/districts/18' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'authorization: ZCQOeur/iscOrTID+6p2EBaUn3Wk6Kz3JE7jMjXEl6IR0+FbjcX8ieaNkutJT9d9EEmZvvmLO5Quov7Q+RSWR+gy1801ZYfjJhiLUR9DFVByxbtiUq6sfKX8DwrUtE1KW/IOOCMS3b5G3xXp5Idho18eWX1lGSy+fkubfxeLwDLZNJWrbwU6t3HET/e8JvZPJbHAMe5XwYw1l1MpGMqK6bDDulUCRibeORBv0V5x2yJFwMvAlL5cESmjO/EPdjvh/vln0bDmxWYqzw==' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/districts/18' \
+  -X 'OPTIONS' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'access-control-request-headers: authorization' \
+  -H 'access-control-request-method: GET' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/ulbs/district/305' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'authorization: ZCQOeur/iscOrTID+6p2EBaUn3Wk6Kz3JE7jMjXEl6IR0+FbjcX8ieaNkutJT9d9EEmZvvmLO5Quov7Q+RSWR+gy1801ZYfjJhiLUR9DFVByxbtiUq6sfKX8DwrUtE1KW/IOOCMS3b5G3xXp5Idho18eWX1lGSy+fkubfxeLwDLZNJWrbwU6t3HET/e8JvZPJbHAMe5XwYw1l1MpGMqK6bDDulUCRibeORBv0V5x2yJFwMvAlL5cESmjO/EPdjvh/vln0bDmxWYqzw==' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/ulbs/district/305' \
+  -X 'OPTIONS' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'access-control-request-headers: authorization' \
+  -H 'access-control-request-method: GET' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' ;
+curl 'https://ssvfurcity-api.sbmurban.org/ss/api/cf/web/save' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'authorization: ZCQOeur/iscOrTID+6p2EBaUn3Wk6Kz3JE7jMjXEl6IR0+FbjcX8ieaNkutJT9d9EEmZvvmLO5Quov7Q+RSWR+gy1801ZYfjJhiLUR9DFVByxbtiUq6sfKX8DwrUtE1KW/IOOCMS3b5G3xXp5Idho18eWX1lGSy+fkubfxeLwDLZNJWrbwU6t3HET/e8JvZPJbHAMe5XwYw1l1MpGMqK6bDDulUCRibeORBv0V5x2yJFwMvAlL5cESmjO/EPdjvh/vln0bDmxWYqzw==' \
+  -H 'content-type: application/json' \
+  -H 'origin: https://cf.sbmurban.org' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' \
+  --data-raw '{"m_ulb_id":"801583","is_resident":"Yes","location_name":"TMB","res_phone":"9205230727","res_title":"","res_name":"","res_age":25,"res_gender":"M","cf_date":"2026-04-26 15:43:43","cf_response":[{"FQ1":"HH","FQ2":"YA","FQ3":"SEG","FQ4":"Y","FQ5":"EX","FQ6":"N","FQ7":"VE","FQ8":"NN","FQ9":"VS","FQ10":"Y_USED","FQ11":"ULB","FQ12":"OTHER","FQ13":"5"}],"ss_period":"2026","otp":"713449"}' ;
+curl 'https://cf.sbmurban.org/static/media/ThankYou.1e5c83c6a5cd17e79b8d.png' \
+  -H 'accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://cf.sbmurban.org/thankyou' \
+  -H 'sec-ch-ua: "Chromium";v="147", "Not.A/Brand";v="8"' \
+  -H 'sec-ch-ua-mobile: ?1' \
+  -H 'sec-ch-ua-platform: "iOS"' \
+  -H 'sec-fetch-dest: image' \
+  -H 'sec-fetch-mode: no-cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1'
